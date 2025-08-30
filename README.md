@@ -62,16 +62,3 @@ bibliotech/
 1. Registra autores: *Gabriel García Márquez*, *Isabel Allende*.
 2. Categorías: *Novela*, *Cuento*.
 3. Agrega libros y realiza un préstamo desde **Libros → Prestar**.
-
-## 🔗 GitHub
-Crea un repo y sube el contenido:
-```bash
-git init
-git add .
-git commit -m "Bibliotech: primera versión (POO, CRUD, préstamos)"
-git branch -M main
-git remote add origin https://github.com/TU_USUARIO/bibliotech.git
-git push -u origin main
-```
-
-¡Éxitos! Si quieres versión con MySQL/SQLite y migraciones, te dejo una rama nueva.
